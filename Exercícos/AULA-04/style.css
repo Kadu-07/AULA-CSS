@@ -1,0 +1,31 @@
+body {
+    background-color: beige;
+    background-image: url(./download.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 1000px;
+}
+
+* {
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1 {
+    text-shadow: 5px 2px 4px wheat;
+    text-align: center;
+    font-size: 40px;
+}
+
+p {
+    text-align: justify;
+    font-size: 20px;
+    line-height: 120%;
+}
+
+div {
+    padding: 5px;
+    margin: 50px;
+    background-color: blanchedalmond;
+}

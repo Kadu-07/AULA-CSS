@@ -1,0 +1,25 @@
+body {
+    background-color: blanchedalmond;
+}
+
+div {
+    background-color: black;
+    height: 300px;
+    width: 300px;
+
+    padding: 30px;
+    /* padding-top: ;
+    padding-right: ;
+    padding-bottom: ;
+    padding-left: ; */
+
+    margin: 30px;
+    /* margin-top: ;
+    margin-right: ;
+    margin-bottom: ;
+    margin-left: ; */
+
+    border: 5px solid rebeccapurple;
+
+    /* padding: 200px 200px; */
+}

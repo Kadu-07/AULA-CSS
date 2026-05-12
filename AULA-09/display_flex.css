@@ -1,0 +1,51 @@
+.container {
+    height: 500px;
+    width: 800px;
+    border: 2px double #676767;
+    background-color: cyan;
+    display: flex;
+    /* direction: rtl; */
+    /* flex-direction: row-reverse; */
+    /* justify-content: flex-start; */
+    /* flex-direction: row; */
+    /* align-items: baseline; */
+    
+    /* align-items: center; */
+    /* justify-content: center; */
+
+    /* flex-wrap: wrap-reverse; */
+    justify-content: ;
+    flex-direction: ;
+}
+
+.cx {
+    height: 80px;
+    width: 80px;
+    border: 1px solid black;
+    margin: 5px;
+    text-align: center;
+}
+
+.cx1 {
+    background-color: violet;
+    font-weight: 700;
+    color: aliceblue;
+    order: 3;
+    flex-grow: 1;
+}
+
+.cx2 {
+    background-color: tomato;
+    font-weight: 700;
+    color: aliceblue;
+    order: 1;
+    flex-grow: 2;
+}
+
+.cx3 {
+    background-color: limegreen;
+    font-weight: 700;
+    color: aliceblue;
+    order: 2;
+    flex-shrink: 2;
+}

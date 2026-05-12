@@ -1,0 +1,4 @@
+div {
+    height: 100vh;
+    background-image: linear-gradient(120deg,red, blue);
+}

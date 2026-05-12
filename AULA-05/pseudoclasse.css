@@ -1,0 +1,32 @@
+body {
+    background-color: cadetblue;
+}
+
+a:visited {
+    color: red;
+}
+
+.ativo:active {
+    color: black;
+}
+
+#nome:focus {
+    font-family: cursive;
+    font-size: 18px;
+    font-weight: 700px;
+    color: red;
+    background-color: blue;
+}
+
+#contato:focus {
+    font-family: cursive;
+    font-size: 36px;
+    color: blue;
+    background-color: red;
+}
+
+h1:hover {
+    text-align: center;
+    color: rebeccapurple;
+    font-size: 32px;
+}

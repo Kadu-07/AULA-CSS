@@ -1,0 +1,26 @@
+h1 {
+    border: 2px dotted purple;
+    margin: 10px;
+}
+
+/* p {
+    border-top: ;
+    border-right: ;
+    border-bottom: ;
+    border-left: ;
+
+    border-style: dotted;
+
+    border-color: blue;
+
+    border-width: 5px;
+} */
+
+figure {
+    text-align: center;
+    background-color: beige;
+}
+
+figcaption {
+    font-size: 14px;
+}

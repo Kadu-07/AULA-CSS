@@ -1,0 +1,52 @@
+.container {
+    height: 100vh;
+    background-color: silver;
+    border: 1px solid rebeccapurple;
+    display: grid;
+    padding: 10px;
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas: 
+    'header header header header header header'
+    'main main main main prop prop'
+    'main main main main prop prop'
+    'article article section section section section'
+    'article article section section section section'
+    'footer footer footer footer footer footer'
+    ;
+    gap: 10px;
+}
+
+.container div {
+    padding: 10px;
+    color: whitesmoke;
+}
+
+.cx1 {
+    background-color: blue;
+    grid-area: header;
+}
+.cx2 {
+    background-color: orangered;
+    grid-area: main;
+}
+
+.cx3 {
+    background-color: cyan;
+    grid-area: prop;
+}
+
+.cx4 {
+    background-color: black;
+    grid-area: article;
+}
+
+.cx5 {
+    background-color: purple;
+    grid-area: section;
+}
+
+.cx6 {
+    background-color: aqua;
+    grid-area: footer;
+}

@@ -1,0 +1,24 @@
+:root {
+    font-size: 62.5%; /* 10px*/
+
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: fixed;
+    background-color: black;
+    width: 100%;
+}
+
+#menu1 {
+    background-color: brown;
+    height: 100vh;
+}
+#menu2 {
+    background-color: blue;
+    height: 100vh;
+}
+#menu3 {
+    background-color: pink;
+    height: 100vh;
+}

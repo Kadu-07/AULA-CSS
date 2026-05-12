@@ -1,0 +1,32 @@
+.container {
+    height: 100vh;
+    background-color: silver;
+    border: 1px solid rebeccapurple;
+    display: grid;
+    padding: 10px;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+    row-gap: 20px;
+    column-gap: 10px;
+}
+
+.cx1 {
+    background-color: limegreen;
+    grid-row-start: ;
+    grid-row-end: ;
+    grid-column-start: ;
+    grid-column-end: ;
+}
+
+.cx2 {
+    background-color: purple;
+}
+
+.cx3 {
+    background-color: black;
+}
+
+.cx4 {
+    background-color: yellow;
+}

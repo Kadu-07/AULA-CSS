@@ -1,0 +1,33 @@
+* {
+    background-color: silver;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.cor_texto {
+    color: violet;
+    text-align: center;
+}
+
+.tamanho_fonte {
+    font-size: 22px;
+    background-color: blueviolet;
+}
+
+.cor_paragrafo {
+    color: red;
+    font-size: 20px;
+}
+
+#titulo {
+    color: brown;
+}
+
+main p {
+    background-color: coral;
+}
+
+h1, h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

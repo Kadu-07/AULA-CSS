@@ -1,0 +1,38 @@
+:root {
+    /* Cor padrão da pág. */
+    --cor-fundo: #bbd0ee;
+    --cor-titulo: #3385FF;
+    --cor-texto: #044bb4;
+
+    /* Fonto do texto */
+    --titulo: arial, sans-serif;
+    --texto-padrao: helvetica;
+
+    /* Tamanho fonte */
+    --titulo-primario: 30px;
+    --sub-titulo: 26px;
+    --corpo-texto: 20px;
+}
+
+body {
+    background-color: var(--cor-fundo);
+}
+
+h1 {
+    color: var(--cor-titulo);
+    font-size:  var(--titulo-primario);
+    font-style: var(--titulo);
+}
+
+h2 {
+    color: var(--cor-titulo);
+    font-size: var(--sub-titulo);
+    font-style: var(--titulo);
+}
+
+p {
+    color: var(--cor-texto);
+    font-size: var(--corpo-texto);
+    font-style: var(--texto-padrao);
+}
+

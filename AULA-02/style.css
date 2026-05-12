@@ -1,0 +1,14 @@
+body {
+    background-color: burlywood;
+    color: teal;
+    text-align: center;
+}
+
+p {
+    text-align: left;
+    font-family: monospace;
+}
+
+h2 {
+    font-family: sans-serif;
+}

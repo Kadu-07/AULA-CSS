@@ -1,0 +1,70 @@
+.container {
+    height: 100vh;
+    background-color: green;
+    border: 1px solid rebeccapurple;
+    display: grid;
+    padding: 10px;
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas: 
+    'eye1 fundo1 fundo1 eye2'
+    'eye1 fundo1 fundo1 eye2'
+    'fundo2 nariz nariz fundo3'
+    'boca boca boca boca'
+    'boca2 fundo4 fundo4 boca3'
+    ;
+}
+
+.container div {
+    padding: 10px;
+    color: whitesmoke;
+}
+
+.cx1 {
+    background-color: black;
+    grid-area: eye1;
+}
+.cx2 {
+    background-color: green;
+    grid-area: fundo1;
+}
+
+.cx3 {
+    background-color: black;
+    grid-area: eye2;
+}
+
+.cx4 {
+    background-color: green;
+    grid-area: fundo2;
+}
+
+.cx5 {
+    background-color: black;
+    grid-area: nariz;
+}
+
+.cx6 {
+    background-color: green;
+    grid-area: fundo3;
+}
+
+.cx7 {
+    background-color: black;
+    grid-area: boca;
+}
+
+.cx8 {
+    background-color: black;
+    grid-area: boca2;
+}
+
+.cx9 {
+    background-color: black;
+    grid-area: fundo4;
+}
+
+.cx9 {
+    background-color: black;
+    grid-area: boca3;
+}

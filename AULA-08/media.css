@@ -1,0 +1,47 @@
+body {
+    background-color: antiquewhite;
+}
+
+@media screen and (max-width:400px) {
+    h1 {
+        color: blueviolet;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width:900px) {
+    h2 {
+        color: violet;
+        text-align: center;
+    }
+}
+
+@media print and (max-width:1000px) {
+    h3 {
+        text-align: center;
+        color: brown;
+    }
+}
+
+@media (max-width:2480px) {
+    h4 {
+        background-color: sienna;
+        color: antiquewhite;
+        text-align: center;
+    }
+}
+
+@media (min-width:650px) and (max-width:700px) {
+    h5 {
+        color: blue;
+        background-color: black;
+    }
+}
+
+@media (orientation: landscape) {
+    h6 {
+        color: yellow;
+        background-color: black;
+        font-size: 2em;
+    }
+}

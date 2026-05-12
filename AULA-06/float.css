@@ -1,0 +1,43 @@
+main {
+    margin: 0 auto;
+    border: 2px double green;
+    border-radius: 3%;
+    width: 800px;
+    padding: 10px;
+    overflow: auto;
+    text-align: justify;
+    background-image: linear-gradient(red, blue);
+    box-sizing: border-box;
+}
+
+h1 {
+    text-shadow: 3px 2px 5px blue;
+    text-align: center;
+}
+
+img {
+    border: 1px solid;
+    float: left;
+    margin: 10px;
+}
+
+p {
+    padding: 20px;
+}
+
+.clear {
+    clear: both;
+}
+
+span {
+    float: ;
+    clear: ;
+    height: ;
+    width: ;
+    box-sizing: ;
+    overflow: ;
+    scroll-behavior: ;
+    /* 
+    vh vmin vmax
+    */
+}

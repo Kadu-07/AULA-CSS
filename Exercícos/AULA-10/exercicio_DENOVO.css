@@ -1,0 +1,31 @@
+.container {
+    height: 80vh;
+    background-color: #c0c0c0;
+    border: 1px solid #663399;
+    display: grid;
+    padding: 10px;
+    grid-template-columns: auto auto;
+    gap: 5px;
+    /* justify-items: center;
+    align-items: center; */
+    /* place-items: center center; */
+    justify-content: center;
+    align-content: center;
+}
+
+.cx1 {
+    background-color: limegreen;
+    justify-self: start;
+}
+
+.cx2 {
+    background-color: purple;
+}
+
+.cx3 {
+    background-color: black;
+}
+
+.cx4 {
+    background-color: yellow;
+}

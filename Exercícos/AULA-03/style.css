@@ -1,0 +1,18 @@
+* {
+    font-size: 20px;
+    font-family: Bitcount Grid Double;
+    color: violet;
+    text-align: center;
+}
+
+body {
+    background-color: purple;
+}
+
+h1 {
+    text-shadow: 5px 5px 3px blueviolet;
+}
+
+p {
+    line-height: 170%;
+}
